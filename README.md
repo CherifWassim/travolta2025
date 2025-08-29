@@ -1,3 +1,34 @@
+# FC Ultimate Team — Frontend (Faux UI)
+
+This project contains a minimalist frontend inspired by the EA Sports FC Ultimate Team web app (https://www.ea.com/ea-sports-fc/ultimate-team/web-app/). It is not affiliated with EA and does not include proprietary assets or functionality. It is intended as a UI scaffold only.
+
+## Run locally
+
+- npm start — start the development server (http://localhost:3000)
+- npm run build — production build
+
+## Structure
+
+- src/components/TopNav.js — top navigation bar
+- src/components/Sidebar.js — left navigation with primary sections
+- src/components/pages/* — page placeholders (Accueil, Équipes, Transferts, Boutique, Club)
+- src/App.js — app layout and state-based navigation (no router dependency)
+
+## Notes
+
+- No external routing library is used; navigation is handled by React state to keep dependencies minimal.
+- All content is mock/demo. Replace with real APIs and data as needed.
+- Visuals aim for a dark theme inspired by the referenced app without copying exact designs or assets.
+
+### Authentification (écran de connexion)
+- À l'ouverture, une page de connexion s'affiche avec un design très proche de la page EA, mais réalisé avec notre propre CSS/markup (aucun asset ni code propriétaire). 
+- Cette connexion est purement démonstrative: aucune requête vers les services EA n'est effectuée.
+- Saisissez un email valide et un mot de passe non vide, puis cliquez sur "Se connecter" pour accéder à l'app.
+- "Rester connecté" persiste l'état en localStorage (ou sessionStorage si décoché).
+- "Déconnexion" dans la barre supérieure efface l'état et ramène à l'écran de connexion.
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
